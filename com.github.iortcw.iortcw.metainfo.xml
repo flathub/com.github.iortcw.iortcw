@@ -70,6 +70,8 @@
   </releases>
 
   <content_rating type="oars-1.1">
+<!-- Since it's a game engine and does not provide any game data, the following ratings appear to be a bit intense. -->
+<!--
     <content_attribute id="violence-realistic">intense</content_attribute>
     <content_attribute id="violence-bloodshed">intense</content_attribute>
     <content_attribute id="violence-desecration">mild</content_attribute>
@@ -77,6 +79,7 @@
     <content_attribute id="sex-themes">mild</content_attribute>
     <content_attribute id="sex-appearance">moderate</content_attribute>
     <content_attribute id="social-chat">intense</content_attribute>
+-->
   </content_rating>
 </component>
 
